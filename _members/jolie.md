@@ -7,6 +7,7 @@ pronouns: she/her
 github: "JolieLai"
 email: "jolie@purdue.edu"
 linkedin: "jolielai"
+website: "https://jolielai.com/"
 image: "jolie.jpg"
 group: Undergraduate Students
 group_rank: 5
