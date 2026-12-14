@@ -8,17 +8,17 @@ github_repos:
     name: OMPL
     description: The Open Motion Planning Library.
     language: C++
-    stars: 2209
+    stars: 2228
   - repo: KavrakiLab/vamp
     name: VAMP
     description: SIMD-accelerated sampling-based motion planning.
     language: C++
-    stars: 509
+    stars: 513
   - repo: CoMMALab/pRRTC
     name: pRRTC
     description: GPU-parallel RRT-Connect.
     language: Cuda
-    stars: 86
+    stars: 88
   - repo: CoMMALab/cricket
     name: cricket
     description: Tracing compiler with CppAD and Pinocchio.
@@ -28,7 +28,7 @@ github_repos:
     name: foam
     description: Convert URDF geometry to spheres.
     language: Python
-    stars: 194
+    stars: 195
   - repo: CoMMALab/DiffVineSimPy
     name: DiffVineSimPy
     description: Physics-grounded differentiable simulation for soft growing robots.
@@ -53,12 +53,12 @@ github_repos:
     name: MotionBenchMaker
     description: Generate and benchmark datasets for robot manipulation problems.
     language: C++
-    stars: 114
+    stars: 117
   - repo: KavrakiLab/capt
     name: CAPT
     description: Rust implementation of the Collision-Affording Point Tree for fast pointcloud collision checking.
     language: Rust
-    stars: 38
+    stars: 39
   - repo: KavrakiLab/pyre
     name: PYRE
     description: SPARK and FLAME, two learning-for-motion-planning frameworks for high-DOF robots.

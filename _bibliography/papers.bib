@@ -267,6 +267,21 @@
   volume   = 11,
   year     = 2026
 }
+@misc{mctume2026pushvine,
+  abbr          = {ARXIV},
+  abstract      = {Soft growing robots, also known as vine robots, extend by everting from the tip, which lets them move through confined, cluttered spaces through their compliance. Existing models of vine robots have investigated navigation, where the environment is immovable, but not manipulation, where objects in the scene could be moved. This work first presents a vine simulator, built on an impulse-based contact formulation, in which rigid objects move according to their mass, inertia, and Coulomb friction in reponse to the vine's actuation. Second, building on this simulator, we propose an extension to prior GPU-parallel kinodynamic planning-as-design approaches to consider the pose of movable objects as well as multiple deployments, enabling multi-step manipulation planning. We demonstrate both the accuracy of our simulator against real trials and the effectiveness of our solver across simulated block puzzles. We release our implementation as open source.},
+  archiveprefix = {arXiv},
+  author        = {Derek D. McTume and Yitian Gao and Laura H. Blumenschein and Zachary Kingston},
+  code          = {https://github.com/CoMMALab/PushVine},
+  eprint        = {2612.18926},
+  note          = {Under Review},
+  pdf           = {https://arxiv.org/abs/2612.18926},
+  preview       = {pushvine.webm},
+  primaryclass  = {cs.RO},
+  projects      = {softrob},
+  title         = {Simulation and Planning of Soft Growing Robots with Movable Objects},
+  year          = 2026
+}
 @misc{vashisth2026replanvla,
   abbr          = {ARXIV},
   abstract      = {Vision-Language-Action (VLA) models have emerged as a promising paradigm for general-purpose robotic manipulation, yet their performance often degrades on long-horizon tasks that require multiple interdependent manipulations. Instead of burdening the VLA policies with long-horizon reasoning, memory, action generation, progress tracking, and error recovery, we argue for leveraging their short-horizon manipulation capabilities within an execution-aware framework. To this end, we introduce RePlan-VLA, a VLA-agnostic framework that translates a VLA's short-horizon capabilities into reliable long-horizon execution. RePlan-VLA explicitly monitors the robot's motion for progress evaluation, and adaptively revises the future plan based on observed outcomes. We preserve the underlying VLA policy entirely, requiring no additional fine-tuning. Experiments on RoboCasa365 and CALVIN benchmarks show an improvement of 21.9\% and 10.4\% in success rate over the next strongest baseline. We also validate our approach for real-world deployment on a Franka Research 3 robot.},

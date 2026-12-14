@@ -83,6 +83,11 @@
     member: true
     url: andy
 
+"mctume":
+  - firstname: ["Derek D.", "Derek"]
+    member: true
+    url: derek
+
 "mengdibayev":
   - firstname: ["Miras"]
     member: true
